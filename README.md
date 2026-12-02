@@ -31,7 +31,6 @@ All data cleaning, cohort tracking, and statistical aggregation were executed in
 * `04_seller_concentration.py` — Seller-level Pareto analysis identifying the top 50 delay-driving merchants.
 * `05_category_and_geo_breakdown.py` — Product category and state-level fulfillment bottleneck segmentation.
 * `06_export_tableau_data.py` — Pre-aggregated master flat-file generation (`olist_tableau_master.csv`) to prevent many-to-many join duplication in Tableau.
-* `Olist_E-Commerce_Executive_Summary.pdf` — One-page executive briefing slide prepared for Operations, Logistics, and Retention leadership.
 
 ---
 
